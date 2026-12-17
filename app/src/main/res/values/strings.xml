@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kitap &amp; Medya Kumandası</string>
+
+    <!-- Üst Bağlantı Çubuğu -->
+    <string name="status_not_connected">Bağlı Değil</string>
+    <string name="status_saved_device">Kayıtlı: %s</string>
+    <string name="status_connected_device">%s</string>
+    <string name="connect">Bağlan</string>
+    <string name="devices_button">Cihazlar</string>
+    <string name="connecting">Bağlanıyor…</string>
+    <string name="reconnect">Yeniden Bağlan</string>
+    <string name="disconnect">Bağlantıyı Kes</string>
+    <string name="connected_suffix">Bağlı</string>
+    <string name="select_device_title">Eşleşmiş Cihaz Seç</string>
+    <string name="no_paired_devices">Eşleşmiş Bluetooth cihazı bulunamadı. Lütfen önce tableti veya hedef cihazı Android Bluetooth ayarlarından eşleştirin.</string>
+    <string name="open_bluetooth_settings">Bluetooth Ayarları</string>
+    <string name="unknown_device">Bilinmeyen Cihaz</string>
+    <string name="connected_toast">%s bağlandı</string>
+    <string name="disconnected_toast">Bağlantı koptu</string>
+    <string name="not_connected_hint">Önce üstten bir cihaza bağlanın</string>
+    <string name="saved_device_not_found">Kayıtlı cihaz bulunamadı, lütfen listeden seçin.</string>
+    <string name="reconnect_failed">Bağlantı başlatılamadı. Hedef cihazın Bluetooth\'u açık mı?</string>
+    <string name="bluetooth_not_supported">Bu cihaz Bluetooth desteklemiyor.</string>
+    <string name="bluetooth_enable_required">Devam etmek için Bluetooth açılmalıdır.</string>
+    <string name="permission_required_message">Bluetooth HID kumandası için Bluetooth izinleri gereklidir.</string>
+
+    <!-- Sekmeler -->
+    <string name="tab_book">Kitap</string>
+    <string name="tab_media">Medya</string>
+    <string name="tab_trackpad">Trackpad</string>
+
+    <!-- Kitap Modu -->
+    <string name="book_prev_page">‹\nÖnceki Sayfa\n(Ses Kıs)</string>
+    <string name="book_next_page">›\nSonraki Sayfa\n(Ses Aç)</string>
+    <string name="prev_page_desc">Önceki Sayfa</string>
+    <string name="next_page_desc">Sonraki Sayfa</string>
+    <string name="brightness_down">☀ Parlaklık −</string>
+    <string name="brightness_up">☀ Parlaklık +</string>
+    <string name="nav_back">↩ Geri</string>
+    <string name="nav_home">⌂ Ana Ekran</string>
+
+    <!-- Medya Modu -->
+    <string name="seek_mode_arrows">10 sn Tuşu: Oklar (← / →)</string>
+    <string name="seek_mode_jl">10 sn Tuşu: YouTube (J / L)</string>
+    <string name="seek_back_10s">↺\n10 sn Geri</string>
+    <string name="play_pause">⏯\nOynat / Duraklat</string>
+    <string name="seek_forward_10s">↻\n10 sn İleri</string>
+    <string name="prev_track">⏮ Önceki</string>
+    <string name="rewind">⏪ Sar</string>
+    <string name="fast_forward">Sar ⏩</string>
+    <string name="next_track">Sonraki ⏭</string>
+    <string name="vol_down">🔉 Ses −</string>
+    <string name="vol_mute">🔇 Sessiz</string>
+    <string name="vol_up">🔊 Ses +</string>
+    <string name="lock_screen">🔒 Kilitle</string>
+
+    <!-- Trackpad Modu -->
+    <string name="trackpad_hint">Tek parmak: İmleç • Dokun: Sol Tık\nİki parmak dikey: Kaydır (Scroll)</string>
+    <string name="mouse_left_click">Sol Tık</string>
+    <string name="mouse_right_click">Sağ Tık</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="oled_black">#000000</color>
+    <color name="oled_divider">#1A1A1A</color>
+    <color name="surface_dark">#121212</color>
+    <color name="surface_elevated">#1E1E1E</color>
+    <color name="surface_pressed">#282828</color>
+    <color name="border_subtle">#2A2A2A</color>
+    <color name="border_active">#4A4A4A</color>
+    <color name="touch_pressed">#121212</color>
+    <color name="touch_label_dim">#666666</color>
+    <color name="text_primary">#E6E6E6</color>
+    <color name="text_secondary">#A0A0A0</color>
+    <color name="text_muted">#666666</color>
+    <color name="connect_button_text">#D8D8D8</color>
+    <color name="status_connected">#2EA043</color>
+    <color name="status_connecting">#D4A017</color>
+    <color name="status_disconnected">#484848</color>
+</resources>
